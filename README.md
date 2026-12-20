@@ -11,9 +11,9 @@ criterioso por escolha.
 Além do código, sou um amante de música. 🎧
 </p>
 
-<h3>📬 Entre em contato: </h3>
+<h3>📬 Entre em contato</h3>
 
-<div align="center"> 
+<div align="center">
   <a href="https://instagram.com/8e.r.i.k8" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
@@ -22,12 +22,12 @@ Além do código, sou um amante de música. 🎧
   </a>
   <a href="https://www.linkedin.com/in/erik-santosx6" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a> 
+  </a>
 </div>
 
 ---
 
-<p><strong>🛠️ Minha Stack </strong></p>
+<h3>🛠️ Minha Stack</h3>
 <div align="center">
   <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript" width="35" height="35"/>
@@ -38,12 +38,11 @@ Além do código, sou um amante de música. 🎧
   <a href="https://www.python.org" target="_blank" rel="noreferrer">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" width="35" height="35"/>
   </a>
-  <a href="https://www.redis.org/" target="_blank" rel="noreferrer">
+  <a href="https://redis.io/" target="_blank" rel="noreferrer">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" alt="Redis" width="35" height="35"/>
   </a>
   <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="Postgresql" width="35" height="35"/>
-  </a>
   </a>
   <a href="https://www.docker.com/" target="_blank" rel="noreferrer">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker" width="35" height="35"/>
@@ -59,8 +58,12 @@ Além do código, sou um amante de música. 🎧
 <details>
   <summary><strong>🎓 Formações</strong></summary>
   <ul>
-    <li>📚 Cursando Análise e Desenvolvimento de Sistemas - IFPI</li>
-    <li>💻 Técnico em Informática - IFPI</li>
+    <li><strong>📚 Cursando Análise e Desenvolvimento de Sistemas - IFPI</strong>
+    <p>Instituto Federal do Piauí (IFPI) | <i>Cursando</i></p>
+    </li>
+    <li><strong>💻 Técnico em Informática</strong>
+    <p>Instituto Federal do Piauí (IFPI) | 2023</p>
+    </li>
   </ul>
 </details>
 
@@ -69,8 +72,8 @@ Além do código, sou um amante de música. 🎧
   <summary><strong>📊 Estatísticas</strong></summary>
   <br>
   <div align="center">
-    <!-- <img height="180px" align="left" src="https://raw.githubusercontent.com/9eriksantos6/9eriksantos6/output/stats.svg" alt="Erik GitHub Stats" /> -->
-    <img height="180px" align="right" src="https://raw.githubusercontent.com/9eriksantos6/9eriksantos6/output/top-langs.svg" alt="Erik Top Langs" />
+    <img height="180px" align="left" src="https://raw.githubusercontent.com/9erikSantos6/9erikSantos6/output/stats.svg" alt="Erik GitHub Stats" />
+    <img height="180px" align="right" src="https://raw.githubusercontent.com/9erikSantos6/9erikSantos6/output/top-langs.svg" alt="Erik Top Langs" />
   </div>
 </details>
 
